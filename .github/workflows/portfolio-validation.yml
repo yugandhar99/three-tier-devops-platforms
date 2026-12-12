@@ -1,9 +1,9 @@
 name: Portfolio Validation
 on:
   push:
-    branches: [main]
+    branches: [aws-eks]
   pull_request:
-    branches: [main]
+    branches: [aws-eks]
 
 permissions:
   contents: read
